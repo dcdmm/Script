@@ -29,21 +29,21 @@ SOURCE_SUFFIXES: Final[tuple[str, ...]] = (
 )
 
 PROJECTS: Final[dict[str, Path]] = {
-    "LLM": Path(r"C:\Users\duanm\Music\GitHubProjects\LLM"),
-    "MLBase": Path(r"C:\Users\duanm\Music\GitHubProjects\MLBase"),
+    "LLM": Path(r"D:\core\Music\GitHubProjects\LLM"),
+    "MLBase": Path(r"D:\core\Music\GitHubProjects\MLBase"),
     "PyDevelopment": Path(
-        r"C:\Users\duanm\Music\GitHubProjects\PyDevelopment"
+        r"D:\core\Music\GitHubProjects\PyDevelopment"
     ),
-    "RustStudy": Path(r"C:\Users\duanm\Music\GitHubProjects\RustStudy"),
+    "RustStudy": Path(r"D:\core\Music\GitHubProjects\RustStudy"),
     "FrontendStudy": Path(
-        r"C:\Users\duanm\Music\GitHubProjects\FrontendStudy"
+        r"D:\core\Music\GitHubProjects\FrontendStudy"
     ),
-    "CPPStudy": Path(r"C:\Users\duanm\Music\GitHubProjects\CPPStudy"),
-    "OtherStudy": Path(r"C:\Users\duanm\Music\GitHubProjects\OtherStudy"),
+    "CPPStudy": Path(r"D:\core\Music\GitHubProjects\CPPStudy"),
+    "OtherStudy": Path(r"D:\core\Music\GitHubProjects\OtherStudy"),
     "JavaScalaStudy": Path(
-        r"C:\Users\duanm\Music\GitHubProjects\JavaScalaStudy"
+        r"D:\core\Music\GitHubProjects\JavaScalaStudy"
     ),
-    "SQLStudy": Path(r"C:\Users\duanm\Music\GitHubProjects\SQLStudy"),
+    "SQLStudy": Path(r"D:\core\Music\GitHubProjects\SQLStudy"),
 }
 
 SOURCE_COLORS: Final[dict[str, str]] = {

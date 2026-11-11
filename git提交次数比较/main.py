@@ -31,15 +31,15 @@ custom_colors = [
 ]
 
 projects = {
-    "LLM": r'C:\Users\duanm\Music\GitHubProjects\LLM',
-    "MLBase": r'C:\Users\duanm\Music\GitHubProjects\MLBase',
-    "PyDevelopment": r'C:\Users\duanm\Music\GitHubProjects\PyDevelopment',
-    "RustStudy": r'C:\Users\duanm\Music\GitHubProjects\RustStudy',
-    "FrontendStudy": r'C:\Users\duanm\Music\GitHubProjects\FrontendStudy',
-    "CPPStudy": r'C:\Users\duanm\Music\GitHubProjects\CPPStudy',
-    "JavaScalaStudy": r'C:\Users\duanm\Music\GitHubProjects\JavaScalaStudy',
-    "OtherStudy": r'C:\Users\duanm\Music\GitHubProjects\OtherStudy',
-    "SQLStudy": r'C:\Users\duanm\Music\GitHubProjects\SQLStudy'
+    "LLM": r'D:\core\Music\GitHubProjects\LLM',
+    "MLBase": r'D:\core\Music\GitHubProjects\MLBase',
+    "PyDevelopment": r'D:\core\Music\GitHubProjects\PyDevelopment',
+    "RustStudy": r'D:\core\Music\GitHubProjects\RustStudy',
+    "FrontendStudy": r'D:\core\Music\GitHubProjects\FrontendStudy',
+    "CPPStudy": r'D:\core\Music\GitHubProjects\CPPStudy',
+    "JavaScalaStudy": r'D:\core\Music\GitHubProjects\JavaScalaStudy',
+    "OtherStudy": r'D:\core\Music\GitHubProjects\OtherStudy',
+    "SQLStudy": r'D:\core\Music\GitHubProjects\SQLStudy'
 }
 
 
