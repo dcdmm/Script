@@ -31,15 +31,15 @@ custom_colors = [
 ]
 
 projects = {
-    "LLM": r'D:\core\Music\GitHubProjects\LLM',
-    "MLBase": r'D:\core\Music\GitHubProjects\MLBase',
-    "PyDevelopment": r'D:\core\Music\GitHubProjects\PyDevelopment',
-    "RustStudy": r'D:\core\Music\GitHubProjects\RustStudy',
-    "FrontendStudy": r'D:\core\Music\GitHubProjects\FrontendStudy',
-    "CPPStudy": r'D:\core\Music\GitHubProjects\CPPStudy',
-    "JavaScalaStudy": r'D:\core\Music\GitHubProjects\JavaScalaStudy',
-    "OtherStudy": r'D:\core\Music\GitHubProjects\OtherStudy',
-    "SQLStudy": r'D:\core\Music\GitHubProjects\SQLStudy'
+    "LLM": r'D:\core\my\LLM',
+    "MLBase": r'D:\core\my\MLBase',
+    "PyDevelopment": r'D:\core\my\PyDevelopment',
+    "RustStudy": r'D:\core\my\RustStudy',
+    "FrontendStudy": r'D:\core\my\FrontendStudy',
+    "CPPStudy": r'D:\core\my\CPPStudy',
+    "JavaScalaStudy": r'D:\core\my\JavaScalaStudy',
+    "OtherStudy": r'D:\core\my\OtherStudy',
+    "SQLStudy": r'D:\core\my\SQLStudy'
 }
 
 

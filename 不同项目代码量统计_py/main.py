@@ -29,21 +29,21 @@ SOURCE_SUFFIXES: Final[tuple[str, ...]] = (
 )
 
 PROJECTS: Final[dict[str, Path]] = {
-    "LLM": Path(r"D:\core\Music\GitHubProjects\LLM"),
-    "MLBase": Path(r"D:\core\Music\GitHubProjects\MLBase"),
+    "LLM": Path(r"D:\core\my\LLM"),
+    "MLBase": Path(r"D:\core\my\MLBase"),
     "PyDevelopment": Path(
-        r"D:\core\Music\GitHubProjects\PyDevelopment"
+        r"D:\core\my\PyDevelopment"
     ),
-    "RustStudy": Path(r"D:\core\Music\GitHubProjects\RustStudy"),
+    "RustStudy": Path(r"D:\core\my\RustStudy"),
     "FrontendStudy": Path(
-        r"D:\core\Music\GitHubProjects\FrontendStudy"
+        r"D:\core\my\FrontendStudy"
     ),
-    "CPPStudy": Path(r"D:\core\Music\GitHubProjects\CPPStudy"),
-    "OtherStudy": Path(r"D:\core\Music\GitHubProjects\OtherStudy"),
+    "CPPStudy": Path(r"D:\core\my\CPPStudy"),
+    "OtherStudy": Path(r"D:\core\my\OtherStudy"),
     "JavaScalaStudy": Path(
-        r"D:\core\Music\GitHubProjects\JavaScalaStudy"
+        r"D:\core\my\JavaScalaStudy"
     ),
-    "SQLStudy": Path(r"D:\core\Music\GitHubProjects\SQLStudy"),
+    "SQLStudy": Path(r"D:\core\my\SQLStudy"),
 }
 
 SOURCE_COLORS: Final[dict[str, str]] = {
