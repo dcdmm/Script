@@ -10,6 +10,7 @@ from matplotlib.ticker import StrMethodFormatter
 
 SourceCounts: TypeAlias = dict[str, int]
 ProjectCounts: TypeAlias = dict[str, SourceCounts]
+WslRepo: TypeAlias = tuple[str, str]  # WSL 发行版、Linux 仓库路径
 
 SOURCE_SUFFIXES: Final[tuple[str, ...]] = (
     ".py",
@@ -26,9 +27,10 @@ SOURCE_SUFFIXES: Final[tuple[str, ...]] = (
     ".css",
     ".js",
     ".jsx",
+    ".go",
 )
 
-PROJECTS: Final[dict[str, Path]] = {
+PROJECTS: Final[dict[str, Path | WslRepo]] = {
     "LLM": Path(r"D:\core\my\LLM"),
     "MLBase": Path(r"D:\core\my\MLBase"),
     "PyDevelopment": Path(
@@ -44,6 +46,7 @@ PROJECTS: Final[dict[str, Path]] = {
         r"D:\core\my\JavaScalaStudy"
     ),
     "SQLStudy": Path(r"D:\core\my\SQLStudy"),
+    "GoStudy": ("Ubuntu-22.04", "/home/GoStudy"),
 }
 
 SOURCE_COLORS: Final[dict[str, str]] = {
@@ -61,6 +64,7 @@ SOURCE_COLORS: Final[dict[str, str]] = {
     ".css": "#663399",
     ".js": "#E7C500",
     ".jsx": "#149ECA",
+    ".go": "#00ADD8",
     "CMakeLists.txt": "#064F8C",
 }
 
@@ -75,25 +79,23 @@ DISPLAY_DPI: Final = 160
 EXPORT_DPI: Final = 300
 
 
-def count_git_source_files(directory: str | os.PathLike[str]) -> SourceCounts:
+def count_git_source_files(directory: str | os.PathLike[str] | WslRepo) -> SourceCounts:
     """统计已经纳入 Git 版本控制的源码文件数量"""
-    try:
+    if isinstance(directory, tuple):
+        distro, path = directory
+        git = ["wsl.exe", "-d", distro, "--exec", "git", "-C", path]
+    else:
         repository = Path(directory).resolve()
+        git = ["git", "-c", f"safe.directory={repository}", "-C", str(repository)]
+
+    try:
         result: subprocess.CompletedProcess[bytes] = subprocess.run(
-            [
-                "git",
-                "-c",
-                f"safe.directory={repository}",
-                "-C",
-                str(repository),
-                "ls-files",
-                "-z",
-            ],
+            [*git, "ls-files", "-z"],
             check=True,
             capture_output=True,
         )
     except FileNotFoundError as exc:
-        raise RuntimeError("未找到 git 命令，请先安装 Git 并加入 PATH") from exc
+        raise RuntimeError(f"未找到 {git[0]} 命令，请检查安装和 PATH") from exc
     except subprocess.CalledProcessError as exc:
         stderr = exc.stderr
         error = (

@@ -39,15 +39,21 @@ projects = {
     "CPPStudy": r'D:\core\my\CPPStudy',
     "JavaScalaStudy": r'D:\core\my\JavaScalaStudy',
     "OtherStudy": r'D:\core\my\OtherStudy',
-    "SQLStudy": r'D:\core\my\SQLStudy'
+    "SQLStudy": r'D:\core\my\SQLStudy',
+    "GoStudy": ("Ubuntu-22.04", "/home/GoStudy"),
 }
 
 
 def get_total_commits(repo_path):
     """获取git仓库的总提交次数"""
+    if isinstance(repo_path, tuple):
+        distro, path = repo_path
+        git = ['wsl.exe', '-d', distro, '--exec', 'git', '-C', path]
+    else:
+        git = ['git', '-C', repo_path]
+
     result = subprocess.run(
-        ['git', 'rev-list', '--all', '--count'],
-        cwd=repo_path,
+        [*git, 'rev-list', '--all', '--count'],
         capture_output=True,
         text=True,
         check=True
